@@ -8,6 +8,6 @@ Vous pouvez faire des tests de l'API via le port 5000 de votre localhost et en u
 
 Par la suite, vous pouvez désormais mettre en place le l'affichage de l'application via le dossier "Front" et en composant la commande "docker compose up -d".
 Le front de mon application utilise VueJS.
-L'image de ce front a été générée à partir du dockerfile en faisant un "docker build -t docker.io/lamino526/mon-app:latest". Ce dockerfile se base sur la documentation officielle de vue : https://v2.fr.vuejs.org/v2/cookbook/dockerize-vuejs-app.html
+L'image de ce front a été générée à partir du dockerfile en faisant un "docker build -t docker.io/lamino526/mon-app:latest". Ce dockerfile se base sur la documentation officielle de vue : https://v2.fr.vuejs.org/v2/cookbook/dockerize-vuejs-app.html.
 Grâce à cela, vous pouvez désormais vous rendre dans l'application dont le front est en lien avec le back via votre localhost dans le port :8080. 
 Il vous suffira maintenant de faire les tests via les boutons misent en placent
