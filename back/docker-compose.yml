@@ -1,0 +1,20 @@
+services:
+  api-flask:
+    build: .
+    image: docker.io/lamino526/api-flask:latest
+    ports:
+      - "5000:5000"
+    environment:
+      - REDIS_HOST=redis-db
+    depends_on:
+      - redis-db
+  
+  redis-db:
+    image: redis:alpine
+    command: redis-server --save 60 1
+    volumes:
+      - redis_data:/data
+    restart: always
+  
+volumes:
+  redis_data:

@@ -1,0 +1,7 @@
+version: "3.7"
+
+services:
+  vue-js:
+    image: docker.io/lamino526/mon-app:latest
+    ports:
+        - 8080:8080

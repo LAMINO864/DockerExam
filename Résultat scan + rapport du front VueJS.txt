@@ -1,0 +1,130 @@
+Scan de l'application VueJS :
+
+C:\Users\remib\Desktop\Master2\Docker\TP controle\front>docker scout cves lamino526/mon-app:latest
+    i New version 1.18.4 available (installed version is 1.18.3) at https://github.com/docker/scout-cli
+    v Image stored for indexing
+    v Indexed 1064 packages
+    x Detected 8 vulnerable packages with a total of 7 vulnerabilities
+
+
+## Overview
+
+                    │       Analyzed Image
+────────────────────┼──────────────────────────────
+  Target            │  lamino526/mon-app:latest
+    digest          │  ee7493730fa9
+    platform        │ linux/amd64
+    vulnerabilities │    2C     3H     4M     0L
+    size            │ 140 MB
+    packages        │ 1064
+
+
+## Packages and Vulnerabilities
+
+   1C     0H     0M     0L  execa 0.8.0
+pkg:npm/execa@0.8.0
+
+    x CRITICAL GMS-2020-2 [OWASP Top Ten 2017 Category A9 - Using Components with Known Vulnerabilities]
+      https://scout.docker.com/v/GMS-2020-2
+      Affected range : <2.0.0
+      Fixed version  : 2.0.0
+      CVSS Score     : 9.8
+      CVSS Vector    : CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
+
+
+   1C     0H     0M     0L  execa 1.0.0
+pkg:npm/execa@1.0.0
+
+    x CRITICAL GMS-2020-2 [OWASP Top Ten 2017 Category A9 - Using Components with Known Vulnerabilities]
+      https://scout.docker.com/v/GMS-2020-2
+      Affected range : <2.0.0
+      Fixed version  : 2.0.0
+      CVSS Score     : 9.8
+      CVSS Vector    : CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
+
+
+   0C     1H     0M     0L  glob 11.0.3
+pkg:npm/glob@11.0.3
+
+    x HIGH CVE-2025-64756 [Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')]
+      https://scout.docker.com/v/CVE-2025-64756
+      Affected range : >=11.0.0
+                     : <11.1.0
+      Fixed version  : 11.1.0
+      CVSS Score     : 7.5
+      CVSS Vector    : CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H
+
+
+   0C     1H     0M     0L  cross-spawn 5.1.0
+pkg:npm/cross-spawn@5.1.0
+
+    x HIGH CVE-2024-21538 [Inefficient Regular Expression Complexity]
+      https://scout.docker.com/v/CVE-2024-21538
+      Affected range : <6.0.6
+      Fixed version  : 6.0.6
+      CVSS Score     : 7.7
+      CVSS Vector    : CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P
+
+
+   0C     1H     0M     0L  glob 10.4.5
+pkg:npm/glob@10.4.5
+
+    x HIGH CVE-2025-64756 [Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')]
+      https://scout.docker.com/v/CVE-2025-64756
+      Affected range : >=10.2.0
+                     : <10.5.0
+      Fixed version  : 11.1.0
+      CVSS Score     : 7.5
+      CVSS Vector    : CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H
+
+
+   0C     0H     2M     0L  webpack-dev-server 4.15.2
+pkg:npm/webpack-dev-server@4.15.2
+
+    x MEDIUM CVE-2025-30360 [Origin Validation Error]
+      https://scout.docker.com/v/CVE-2025-30360
+      Affected range : <=5.2.0
+      Fixed version  : 5.2.1
+      CVSS Score     : 6.5
+      CVSS Vector    : CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N
+
+    x MEDIUM CVE-2025-30359 [Exposed Dangerous Method or Function]
+      https://scout.docker.com/v/CVE-2025-30359
+      Affected range : <=5.2.0
+      Fixed version  : 5.2.1
+      CVSS Score     : 5.3
+      CVSS Vector    : CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N
+
+
+   0C     0H     1M     0L  postcss 7.0.39
+pkg:npm/postcss@7.0.39
+
+    x MEDIUM CVE-2023-44270 [Improper Neutralization of Line Delimiters]
+      https://scout.docker.com/v/CVE-2023-44270
+      Affected range : <8.4.31
+      Fixed version  : 8.4.31
+      CVSS Score     : 5.3
+      CVSS Vector    : CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N
+
+
+   0C     0H     1M     0L  tar 7.5.1
+pkg:npm/tar@7.5.1
+
+    x MEDIUM CVE-2025-64118 [Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition')]
+      https://scout.docker.com/v/CVE-2025-64118
+      Affected range : =7.5.1
+      Fixed version  : 7.5.2
+      CVSS Score     : 6.1
+      CVSS Vector    : CVSS:4.0/AV:L/AC:H/AT:P/PR:L/UI:P/VC:H/VI:L/VA:L/SC:H/SI:H/SA:H
+
+
+
+9 vulnerabilities found in 8 packages
+  CRITICAL  2
+  HIGH      3
+  MEDIUM    4
+  LOW       0
+
+
+What's next:
+    View base image update recommendations → docker scout recommendations lamino526/mon-app:latest
