@@ -1,0 +1,38 @@
+services:
+  # --- BACKEND ---
+  api-flask:
+    build:
+      context: ./back        # points to the back directory
+    image: docker.io/lamino526/api-flask:latest
+    environment:
+      REDIS_HOST: redis-db
+      # Add more envs as needed:
+      # FLASK_ENV: production
+      # PORT: 5000
+    ports:
+      - "5000:5000"
+    depends_on:
+      - redis-db
+
+  redis-db:
+    image: redis:alpine
+    command: redis-server --save 60 1
+    volumes:
+      - redis_data:/data
+    restart: always
+  
+
+  # --- FRONTEND ---
+  vue-js:
+    build:
+      context: ./front       # points to the front directory
+    image: docker.io/lamino526/mon-app:latest
+    ports:
+      - "8080:8080"
+    depends_on:
+      api-flask:
+        condition: service_started
+    restart: unless-stopped
+
+volumes:
+  redis_data:

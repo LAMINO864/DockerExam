@@ -1,6 +1,7 @@
 import Axios from "axios";
 const axios = Axios.create({});
 
+// L'url devrait etre configurable et pas hardcodées
 class IncrementApi {
     getNumber(){
         return axios.get("http://localhost:5000/compteur");
